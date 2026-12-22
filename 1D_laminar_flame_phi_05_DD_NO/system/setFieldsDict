@@ -1,0 +1,48 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  9
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      setFieldsDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+defaultFieldValues
+(
+	//volScalarFieldValue Yc 0
+	//volScalarFieldValue C 0
+	//volScalarFieldValue T 0
+	//volScalarFieldValue rho 0
+    
+);
+
+regions
+(
+    cylinderToCell
+    {
+        p1 (0.022 0.000025 0.0);
+        p2 (0.044 0.000025 0.0);
+        radius 0.025; //0.018;
+
+        fieldValues
+        (
+	        volScalarFieldValue Yc 0.128992
+	//		volScalarFieldValue C 1
+			//volScalarFieldValue T 1
+			//volScalarFieldValue rho 0.22
+        );
+    }
+
+  
+);
+
+
+// ************************************************************************* //
+
