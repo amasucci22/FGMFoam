@@ -15,7 +15,7 @@ FoamFile
 }
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 
-application     FGMFoamTurb;
+application     FGMFoam;
 
 startFrom       latestTime;
 
